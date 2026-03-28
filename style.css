@@ -1,6 +1,7 @@
 body {
     font-family: Arial;
-    background-image: url('WhatsApp Image 2026-03-28 at 17.18.56.jpeg');
+    background-image: url('WhatsApp Image 2026-03-28 at 17.18.56.jpeg')no-repeat center center fixed;
+    background-size: cover;
     background-repeat: no-repeat;
     background-attachment: fixed;
     background-size: cover;
